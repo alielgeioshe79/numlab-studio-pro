@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Play, Pause, RotateCcw, Trophy, Activity, LineChart, Grid, Sparkles, FileDown, Wand2 } from "lucide-react";
 
-const API = "http://127.0.0.1:8000/api";
+const API = "https://numlab-studio-pro-production.up.railway.app/api";
 
 function FunctionPlot({ curve = [], stepsMap = {}, activeStep = 0, showMethod = "Newton-Raphson", width = 680, height = 340 }) {
   if (!curve.length) {
