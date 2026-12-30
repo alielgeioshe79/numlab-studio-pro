@@ -7,7 +7,9 @@
 ![ReportLab](https://img.shields.io/badge/Reports-ReportLab%20PDF-FF5722?style=for-the-badge)
 
 **NumLab Studio Pro** is a full-stack interactive web platform designed for **Numerical Analysis**. It transforms classical root-finding, linear system solvers, and curve fitting algorithms into live visual races, step-by-step geometric plots, and exportable university-ready PDF lab reports.
-
+## 🌐 Live Demo
+- **Frontend (Live App):** [https://numlab-studio-pro.vercel.app](https://numlab-studio-pro.vercel.app)
+- **Backend (API Docs):** [https://numlab-studio-pro-production.up.railway.app/docs](https://numlab-studio-pro-production.up.railway.app/docs)
 ---
 
 ## ✨ Core Features
